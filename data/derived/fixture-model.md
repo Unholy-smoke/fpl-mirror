@@ -1,6 +1,6 @@
 # Fixture model v0.2 — GW13–20
 
-**Generated** 2026-11-30 14:31 UTC from mirror `2026-11-30T14:30:39Z`.
+**Generated** 2026-11-30 20:11 UTC from mirror `2026-11-30T20:10:55Z`.
 **Observed** 12 gameweek(s) — [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]. With k=6 pseudo-matches, ratings are **33% prior / 67% data** for all 20 clubs on 12 matches. That weight shifts toward data every week.
 
 League mean xG per team-match **1.50**; home 1.66 / away 1.33 at an assumed home advantage of ×1.25.
