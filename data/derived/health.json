@@ -1,12 +1,12 @@
 {
- "checked_utc": "2026-11-29T22:17:43Z",
- "snapshot_run_at": "2026-11-29T22:17:03Z",
+ "checked_utc": "2026-11-30T00:49:07Z",
+ "snapshot_run_at": "2026-11-30T00:48:32Z",
  "worst": "OK",
  "results": [
   {
    "level": "OK",
    "check": "freshness",
-   "msg": "last snapshot 2026-11-29T22:17:03Z (Sun 29 Nov 22:17 GMT), 0.0h old"
+   "msg": "last snapshot 2026-11-30T00:48:32Z (Mon 30 Nov 00:48 GMT), 0.0h old"
   },
   {
    "level": "OK",
@@ -21,12 +21,12 @@
   {
    "level": "OK",
    "check": "progress",
-   "msg": "2026-11-29.csv: 8 stamps, rows/stamp [674, 675] (uneven: normal only if the player pool grew that day); newest stamp matches bootstrap (675 elements)"
+   "msg": "2026-11-30.csv: 1 stamps, rows/stamp [675]; newest stamp matches bootstrap (675 elements)"
   },
   {
    "level": "OK",
    "check": "prices",
-   "msg": "881 rows; newest batch 2026-11-29T00:02:03Z (Sun 29 Nov 00:02 GMT)"
+   "msg": "893 rows; newest batch 2026-11-30T00:48:32Z (Mon 30 Nov 00:48 GMT)"
   },
   {
    "level": "OK",
