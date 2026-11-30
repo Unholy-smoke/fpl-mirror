@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-11-30T09:42:19Z",
+  "last_updated_data": "2026-11-30T14:27:27Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -83,12 +83,12 @@
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 46,
+        "event_total": 49,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 6,
         "rank_sort": 6,
-        "total": 669
+        "total": 672
       },
       {
         "club_badge_src": null,
