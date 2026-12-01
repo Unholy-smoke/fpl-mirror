@@ -1,27 +1,27 @@
 {
- "checked_utc": "2026-12-01T17:22:14Z",
- "snapshot_run_at": "2026-12-01T17:20:48Z",
- "worst": "OK",
+ "checked_utc": "2026-12-01T19:07:23Z",
+ "snapshot_run_at": "2026-12-01T19:06:04Z",
+ "worst": "WARN",
  "results": [
   {
    "level": "OK",
    "check": "freshness",
-   "msg": "last snapshot 2026-12-01T17:20:48Z (Tue 01 Dec 17:20 GMT), 0.0h old"
+   "msg": "last snapshot 2026-12-01T19:06:04Z (Tue 01 Dec 19:06 GMT), 0.0h old"
   },
   {
-   "level": "OK",
+   "level": "WARN",
    "check": "fetches",
-   "msg": "failed_this_run=0; core keys fresh"
+   "msg": "failed_this_run=19; core keys fresh"
   },
   {
    "level": "OK",
    "check": "rivals",
-   "msg": "9 entries, GW12 picks + transfers present for all"
+   "msg": "9 entries, GW13 picks + transfers present for all"
   },
   {
    "level": "OK",
    "check": "progress",
-   "msg": "2026-12-01.csv: 5 stamps, rows/stamp [675]; newest stamp matches bootstrap (675 elements)"
+   "msg": "2026-12-01.csv: 6 stamps, rows/stamp [675]; newest stamp matches bootstrap (675 elements)"
   },
   {
    "level": "OK",
