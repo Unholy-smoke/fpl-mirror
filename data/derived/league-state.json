@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 13,
  "ft_for_gw": 14,
- "source_run_at": "2026-12-01T19:06:04Z",
+ "source_run_at": "2026-12-01T21:58:20Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -12,9 +12,9 @@
    "team_name": "Nwaneris Mate!",
    "rank": 1,
    "total": 781,
-   "gw_points": 67,
+   "gw_points": 0,
    "bank": 2.0,
-   "free_transfers": 1,
+   "free_transfers": 2,
    "transfers_total": 11,
    "hits_total": 0,
    "active_chip_gw": null,
@@ -250,9 +250,9 @@
    "team_name": "Ugarte Freund in Mee",
    "rank": 2,
    "total": 742,
-   "gw_points": 54,
+   "gw_points": 0,
    "bank": 1.1,
-   "free_transfers": 2,
+   "free_transfers": 3,
    "transfers_total": 11,
    "hits_total": 4,
    "active_chip_gw": null,
@@ -493,10 +493,10 @@
    "manager": "Craig Bowen",
    "team_name": "The Krejci Gang",
    "rank": 3,
-   "total": 724,
-   "gw_points": 48,
+   "total": 732,
+   "gw_points": 8,
    "bank": 0.2,
-   "free_transfers": 3,
+   "free_transfers": 4,
    "transfers_total": 9,
    "hits_total": 0,
    "active_chip_gw": null,
@@ -735,9 +735,9 @@
    "team_name": "Cene Juan Cene Jamal",
    "rank": 4,
    "total": 722,
-   "gw_points": 60,
+   "gw_points": 0,
    "bank": 0.2,
-   "free_transfers": 3,
+   "free_transfers": 4,
    "transfers_total": 9,
    "hits_total": 0,
    "active_chip_gw": "bboost",
@@ -749,11 +749,14 @@
     {
      "name": "wildcard",
      "gw": 6
+    },
+    {
+     "name": "bboost",
+     "gw": 13
     }
    ],
    "chips_held_now": [
-    "freehit",
-    "bboost"
+    "freehit"
    ],
    "selling_value": 100.0,
    "squad": [
@@ -975,12 +978,12 @@
    "manager": "Ken Wan",
    "team_name": "The Special Wan",
    "rank": 5,
-   "total": 714,
-   "gw_points": 51,
-   "bank": 2.3,
+   "total": 710,
+   "gw_points": 0,
+   "bank": 1.4,
    "free_transfers": 1,
-   "transfers_total": 15,
-   "hits_total": 20,
+   "transfers_total": 17,
+   "hits_total": 24,
    "active_chip_gw": null,
    "chips_played": [
     {
@@ -1051,10 +1054,10 @@
      "slot": 4,
      "captain": false,
      "vice": false,
-     "purchase": 5.0,
+     "purchase": 5.1,
      "now": 5.2,
      "selling": 5.1,
-     "purchase_source": "start price",
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -1068,7 +1071,7 @@
      "purchase": 6.0,
      "now": 6.1,
      "selling": 6.0,
-     "purchase_source": "start price",
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -1220,10 +1223,10 @@
    "team_name": "Dean's Team",
    "rank": 6,
    "total": 672,
-   "gw_points": 49,
-   "bank": 1.9,
-   "free_transfers": 5,
-   "transfers_total": 7,
+   "gw_points": 0,
+   "bank": 3.4,
+   "free_transfers": 3,
+   "transfers_total": 10,
    "hits_total": 0,
    "active_chip_gw": null,
    "chips_played": [
@@ -1237,7 +1240,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 96.9,
+   "selling_value": 97.6,
    "squad": [
     {
      "element_id": 496,
@@ -1289,10 +1292,10 @@
      "slot": 4,
      "captain": false,
      "vice": false,
-     "purchase": 4.5,
+     "purchase": 5.6,
      "now": 5.6,
-     "selling": 5.0,
-     "purchase_source": "start price",
+     "selling": 5.6,
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -1303,10 +1306,10 @@
      "slot": 5,
      "captain": false,
      "vice": false,
-     "purchase": 6.5,
+     "purchase": 6.7,
      "now": 6.7,
-     "selling": 6.6,
-     "purchase_source": "start price",
+     "selling": 6.7,
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -1345,10 +1348,10 @@
      "slot": 8,
      "captain": false,
      "vice": true,
-     "purchase": 7.0,
+     "purchase": 6.8,
      "now": 6.8,
      "selling": 6.8,
-     "purchase_source": "start price",
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -1458,9 +1461,9 @@
    "team_name": "JesusSelsPopeSenesi",
    "rank": 7,
    "total": 644,
-   "gw_points": 34,
+   "gw_points": 0,
    "bank": 1.7,
-   "free_transfers": 2,
+   "free_transfers": 3,
    "transfers_total": 13,
    "hits_total": 12,
    "active_chip_gw": null,
@@ -1692,7 +1695,7 @@
    "team_name": "WhenTheYrEndsIn7",
    "rank": 8,
    "total": 617,
-   "gw_points": 52,
+   "gw_points": 0,
    "bank": 0.3,
    "free_transfers": 5,
    "transfers_total": 8,
@@ -1930,10 +1933,10 @@
    "team_name": "Zero Fox Given",
    "rank": 9,
    "total": 594,
-   "gw_points": 40,
-   "bank": 4.7,
-   "free_transfers": 2,
-   "transfers_total": 16,
+   "gw_points": 0,
+   "bank": 4.9,
+   "free_transfers": 1,
+   "transfers_total": 18,
    "hits_total": 28,
    "active_chip_gw": null,
    "chips_played": [
@@ -1950,7 +1953,7 @@
     "freehit",
     "3xc"
    ],
-   "selling_value": 95.5,
+   "selling_value": 95.6,
    "squad": [
     {
      "element_id": 597,
@@ -1988,10 +1991,10 @@
      "slot": 3,
      "captain": false,
      "vice": false,
-     "purchase": 5.0,
+     "purchase": 5.1,
      "now": 5.1,
-     "selling": 5.0,
-     "purchase_source": "start price",
+     "selling": 5.1,
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
@@ -2016,10 +2019,10 @@
      "slot": 5,
      "captain": false,
      "vice": true,
-     "purchase": 7.5,
+     "purchase": 7.6,
      "now": 7.7,
      "selling": 7.6,
-     "purchase_source": "start price",
+     "purchase_source": "transfer log",
      "status": "a"
     },
     {
