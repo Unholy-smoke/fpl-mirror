@@ -33,9 +33,9 @@
             "last_rank": 136262,
             "league_id": 16,
             "phase": 1,
-            "rank": 138693,
+            "rank": 138692,
             "rank_count": 1846717,
-            "rank_sort": 138735,
+            "rank_sort": 138734,
             "total": 742
           },
           {
@@ -44,9 +44,9 @@
             "last_rank": 0,
             "league_id": 16,
             "phase": 6,
-            "rank": 238850,
+            "rank": 238851,
             "rank_count": 1846717,
-            "rank_sort": 245760,
+            "rank_sort": 245761,
             "total": 0
           }
         ],
@@ -60,7 +60,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 136262,
         "entry_percentile_rank": 10,
-        "entry_rank": 138693,
+        "entry_rank": 138692,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 16,
@@ -129,9 +129,9 @@
             "last_rank": 785754,
             "league_id": 276,
             "phase": 1,
-            "rank": 801640,
+            "rank": 801639,
             "rank_count": 8884927,
-            "rank_sort": 801839,
+            "rank_sort": 801838,
             "total": 742
           },
           {
@@ -156,7 +156,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 785754,
         "entry_percentile_rank": 10,
-        "entry_rank": 801640,
+        "entry_rank": 801639,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 276,
@@ -177,9 +177,9 @@
             "last_rank": 785996,
             "league_id": 314,
             "phase": 1,
-            "rank": 801907,
+            "rank": 801906,
             "rank_count": 11307174,
-            "rank_sort": 802106,
+            "rank_sort": 802105,
             "total": 742
           },
           {
@@ -204,7 +204,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 785996,
         "entry_percentile_rank": 10,
-        "entry_rank": 801907,
+        "entry_rank": 801906,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 314,
@@ -436,6 +436,6 @@
   "summary_event_points": 0,
   "summary_event_rank": 1467283,
   "summary_overall_points": 742,
-  "summary_overall_rank": 801907,
+  "summary_overall_rank": 801906,
   "years_active": 15
 }
