@@ -44445,11 +44445,11 @@
             "value": 3
           },
           {
-            "element": 656,
+            "element": 183,
             "value": 2
           },
           {
-            "element": 183,
+            "element": 656,
             "value": 1
           }
         ],
@@ -44466,16 +44466,16 @@
             "value": 19
           },
           {
+            "element": 592,
+            "value": 14
+          },
+          {
             "element": 267,
             "value": 13
           },
           {
             "element": 591,
             "value": 13
-          },
-          {
-            "element": 592,
-            "value": 12
           },
           {
             "element": 315,
@@ -44491,7 +44491,7 @@
           },
           {
             "element": 259,
-            "value": 7
+            "value": 9
           },
           {
             "element": 571,
@@ -44525,23 +44525,23 @@
         "h": [
           {
             "element": 194,
-            "value": 56
-          },
-          {
-            "element": 656,
-            "value": 42
+            "value": 57
           },
           {
             "element": 183,
-            "value": 39
+            "value": 40
           },
           {
-            "element": 173,
-            "value": 30
+            "element": 656,
+            "value": 38
           },
           {
             "element": 188,
             "value": 30
+          },
+          {
+            "element": 173,
+            "value": 29
           },
           {
             "element": 175,
@@ -44557,7 +44557,7 @@
           },
           {
             "element": 184,
-            "value": 17
+            "value": 19
           },
           {
             "element": 185,
@@ -44647,16 +44647,16 @@
         ],
         "h": [
           {
-            "element": 173,
-            "value": 15
+            "element": 656,
+            "value": 14
           },
           {
-            "element": 656,
-            "value": 15
+            "element": 173,
+            "value": 13
           },
           {
             "element": 183,
-            "value": 12
+            "value": 13
           },
           {
             "element": 175,
@@ -44671,12 +44671,12 @@
             "value": 10
           },
           {
-            "element": 185,
+            "element": 91,
             "value": 9
           },
           {
-            "element": 91,
-            "value": 8
+            "element": 185,
+            "value": 9
           },
           {
             "element": 655,
@@ -44687,16 +44687,16 @@
             "value": 4
           },
           {
+            "element": 194,
+            "value": 3
+          },
+          {
             "element": 186,
             "value": 2
           },
           {
-            "element": 194,
-            "value": 2
-          },
-          {
             "element": 584,
-            "value": 2
+            "value": 1
           }
         ],
         "identifier": "defensive_contribution"

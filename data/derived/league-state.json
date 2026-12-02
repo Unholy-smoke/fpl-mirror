@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 13,
  "ft_for_gw": 14,
- "source_run_at": "2026-12-01T21:58:20Z",
+ "source_run_at": "2026-12-02T04:20:56Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -273,7 +273,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 100.5,
+   "selling_value": 100.6,
    "squad": [
     {
      "element_id": 572,
@@ -368,8 +368,8 @@
      "captain": false,
      "vice": false,
      "purchase": 7.9,
-     "now": 7.8,
-     "selling": 7.8,
+     "now": 7.9,
+     "selling": 7.9,
      "purchase_source": "transfer log",
      "status": "a"
     },
