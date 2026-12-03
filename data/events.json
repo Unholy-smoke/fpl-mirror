@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:57:51Z",
-  "total_players": 11367293,
+  "generated_at": "2026-12-03T12:04:58Z",
+  "total_players": 11367950,
   "current_event": 13,
   "next_event": 14,
   "next_deadline_utc": "2026-12-05T11:00:00Z",
@@ -684,6 +684,12 @@
       "name": "May",
       "start_event": 34,
       "stop_event": 38
+    },
+    {
+      "id": 12,
+      "name": "Festive Fixtures",
+      "start_event": 16,
+      "stop_event": 19
     }
   ]
 }
