@@ -60,7 +60,10 @@ def free_transfers(history, chips):
         if ft is None:                  # entry joined after GW1
             ft = 1
         if gw in chip_gw:
-            ft = min(5, ft + 1)
+            # Wildcard / Free Hit week: saved FTs are kept but none accrues
+            # (rules: "If you had 2 saved free transfers, you will still have 2").
+            # Fixed 2 Dec 2026: this was ft + 1, overstating by 1 per chip played.
+            ft = min(5, ft)
         else:
             ft = min(5, max(0, ft - h["event_transfers"]) + 1)
     return ft
