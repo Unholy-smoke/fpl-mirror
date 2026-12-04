@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-04T04:47:17Z",
+  "last_updated_data": "2026-12-04T10:42:29Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -39,12 +39,12 @@
         "club_badge_src": null,
         "entry": 118670,
         "entry_name": "Ugarte Freund in Mee",
-        "event_total": 53,
+        "event_total": 54,
         "last_rank": 2,
         "player_name": "Michael Jones",
         "rank": 2,
         "rank_sort": 2,
-        "total": 795
+        "total": 796
       },
       {
         "club_badge_src": null,
@@ -83,23 +83,23 @@
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 36,
+        "event_total": 44,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 6,
         "rank_sort": 6,
-        "total": 708
+        "total": 716
       },
       {
         "club_badge_src": null,
         "entry": 7307209,
         "entry_name": "JesusSelsPopeSenesi",
-        "event_total": 29,
+        "event_total": 37,
         "last_rank": 7,
         "player_name": "Chris Hodierne",
         "rank": 7,
         "rank_sort": 7,
-        "total": 673
+        "total": 681
       },
       {
         "club_badge_src": null,
@@ -116,12 +116,12 @@
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 28,
+        "event_total": 33,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 622
+        "total": 627
       }
     ]
   }

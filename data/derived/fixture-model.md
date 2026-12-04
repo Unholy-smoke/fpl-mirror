@@ -1,6 +1,6 @@
 # Fixture model v0.2 — GW14–21
 
-**Generated** 2026-12-04 04:50 UTC from mirror `2026-12-04T04:50:00Z`.
+**Generated** 2026-12-04 10:44 UTC from mirror `2026-12-04T10:43:33Z`.
 **Observed** 13 gameweek(s) — [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]. With k=6 pseudo-matches, ratings are **32% prior / 68% data** for all 20 clubs on 13 matches. That weight shifts toward data every week.
 
 League mean xG per team-match **1.49**; home 1.66 / away 1.33 at an assumed home advantage of ×1.25.
@@ -16,7 +16,7 @@ League mean xG per team-match **1.49**; home 1.66 / away 1.33 at an assumed home
 | Club | Att *(raw)* | Def | xG14–17 | CS14–17 | xG14–21 | CS14–21 | G−xG | Owned |
 |---|---|---|---|---|---|---|---|---|
 | ★ BHA | 1.25 *(1.28)* | 0.92 | **8.10** | 1.16 | 15.49 | 2.13 | +1.1 | De Cuyper, Groß |
-| ★ ARS | 1.22 *(1.16)* | 0.63 | **7.89** | 1.59 | 15.86 | 3.33 | -2.6 | Calafiori, Raya |
+| ★ ARS | 1.22 *(1.16)* | 0.63 | **7.89** | 1.59 | 15.86 | 3.33 | -2.6 | Raya, Calafiori |
 | ★ MCI | 1.23 *(1.25)* | 0.83 | **7.65** | 1.27 | 14.33 | 2.53 | +1.7 | Haaland |
 | BRE | 1.14 *(1.10)* | 0.97 | **7.17** | 1.02 | 14.12 | 1.96 | +3.7 |  |
 | SUN | 1.00 *(0.89)* | 1.02 | **6.76** | 0.97 | 12.93 | 1.89 | -8.4 |  |
