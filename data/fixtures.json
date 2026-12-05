@@ -48021,17 +48021,186 @@
     "finished_provisional": false,
     "id": 134,
     "kickoff_time": "2026-12-05T12:30:00Z",
-    "minutes": 0,
+    "minutes": 3,
     "provisional_start_time": false,
     "pulse_id": 0,
-    "started": false,
-    "stats": [],
+    "started": true,
+    "stats": [
+      {
+        "a": [],
+        "h": [],
+        "identifier": "goals_scored"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "assists"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "own_goals"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "penalties_saved"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "penalties_missed"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "yellow_cards"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "red_cards"
+      },
+      {
+        "a": [],
+        "h": [
+          {
+            "element": 28,
+            "value": 1
+          }
+        ],
+        "identifier": "saves"
+      },
+      {
+        "a": [],
+        "h": [],
+        "identifier": "bonus"
+      },
+      {
+        "a": [
+          {
+            "element": 379,
+            "value": 8
+          },
+          {
+            "element": 368,
+            "value": 4
+          },
+          {
+            "element": 350,
+            "value": 3
+          },
+          {
+            "element": 356,
+            "value": 3
+          },
+          {
+            "element": 358,
+            "value": 3
+          },
+          {
+            "element": 362,
+            "value": 3
+          },
+          {
+            "element": 366,
+            "value": 3
+          },
+          {
+            "element": 372,
+            "value": 3
+          },
+          {
+            "element": 377,
+            "value": 3
+          },
+          {
+            "element": 579,
+            "value": 3
+          },
+          {
+            "element": 627,
+            "value": 3
+          }
+        ],
+        "h": [
+          {
+            "element": 28,
+            "value": 7
+          },
+          {
+            "element": 40,
+            "value": 3
+          },
+          {
+            "element": 136,
+            "value": 3
+          },
+          {
+            "element": 149,
+            "value": 3
+          },
+          {
+            "element": 151,
+            "value": 3
+          },
+          {
+            "element": 152,
+            "value": 3
+          },
+          {
+            "element": 154,
+            "value": 3
+          },
+          {
+            "element": 156,
+            "value": 3
+          },
+          {
+            "element": 159,
+            "value": 3
+          },
+          {
+            "element": 161,
+            "value": 3
+          },
+          {
+            "element": 583,
+            "value": 3
+          }
+        ],
+        "identifier": "bps"
+      },
+      {
+        "a": [
+          {
+            "element": 356,
+            "value": 1
+          },
+          {
+            "element": 372,
+            "value": 1
+          }
+        ],
+        "h": [
+          {
+            "element": 156,
+            "value": 2
+          },
+          {
+            "element": 161,
+            "value": 1
+          }
+        ],
+        "identifier": "defensive_contribution"
+      }
+    ],
     "team_a": 14,
     "team_a_difficulty": 4,
-    "team_a_score": null,
+    "team_a_score": 0,
     "team_h": 6,
     "team_h_difficulty": 4,
-    "team_h_score": null
+    "team_h_score": 0
   },
   {
     "code": 2645326,
