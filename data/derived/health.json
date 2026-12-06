@@ -1,12 +1,12 @@
 {
- "checked_utc": "2026-12-05T22:30:05Z",
- "snapshot_run_at": "2026-12-05T22:29:27Z",
+ "checked_utc": "2026-12-06T00:35:03Z",
+ "snapshot_run_at": "2026-12-06T00:34:22Z",
  "worst": "OK",
  "results": [
   {
    "level": "OK",
    "check": "freshness",
-   "msg": "last snapshot 2026-12-05T22:29:27Z (Sat 05 Dec 22:29 GMT), 0.0h old"
+   "msg": "last snapshot 2026-12-06T00:34:22Z (Sun 06 Dec 00:34 GMT), 0.0h old"
   },
   {
    "level": "OK",
@@ -21,12 +21,12 @@
   {
    "level": "OK",
    "check": "progress",
-   "msg": "2026-12-05.csv: 9 stamps, rows/stamp [677]; newest stamp matches bootstrap (677 elements)"
+   "msg": "2026-12-06.csv: 1 stamps, rows/stamp [679]; newest stamp matches bootstrap (679 elements)"
   },
   {
    "level": "OK",
    "check": "prices",
-   "msg": "973 rows; newest batch 2026-12-05T01:23:21Z (Sat 05 Dec 01:23 GMT)"
+   "msg": "995 rows; newest batch 2026-12-06T00:34:22Z (Sun 06 Dec 00:34 GMT)"
   },
   {
    "level": "OK",
