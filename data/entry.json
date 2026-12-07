@@ -34,9 +34,9 @@
             "last_rank": 116749,
             "league_id": 16,
             "phase": 1,
-            "rank": 158849,
+            "rank": 158851,
             "rank_count": 1848949,
-            "rank_sort": 158871,
+            "rank_sort": 158873,
             "total": 835
           },
           {
@@ -45,9 +45,9 @@
             "last_rank": 252402,
             "league_id": 16,
             "phase": 6,
-            "rank": 857186,
+            "rank": 857190,
             "rank_count": 1848949,
-            "rank_sort": 857379,
+            "rank_sort": 857383,
             "total": 93
           }
         ],
@@ -61,7 +61,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 116749,
         "entry_percentile_rank": 10,
-        "entry_rank": 158849,
+        "entry_rank": 158851,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 16,
@@ -141,9 +141,9 @@
             "last_rank": 1431236,
             "league_id": 276,
             "phase": 6,
-            "rank": 3866387,
+            "rank": 3866386,
             "rank_count": 8883989,
-            "rank_sort": 3867402,
+            "rank_sort": 3867401,
             "total": 93
           }
         ],
@@ -189,9 +189,9 @@
             "last_rank": 1673270,
             "league_id": 314,
             "phase": 6,
-            "rank": 4613283,
+            "rank": 4613281,
             "rank_count": 11324588,
-            "rank_sort": 4614298,
+            "rank_sort": 4614296,
             "total": 93
           },
           {
@@ -392,9 +392,9 @@
             "last_rank": 1673270,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 4613283,
+            "rank": 4613281,
             "rank_count": 11324588,
-            "rank_sort": 4614298,
+            "rank_sort": 4614296,
             "total": 93
           }
         ],
@@ -446,7 +446,7 @@
   "player_region_name": "Afghanistan",
   "started_event": 1,
   "summary_event_points": 39,
-  "summary_event_rank": 7898636,
+  "summary_event_rank": 7898628,
   "summary_overall_points": 835,
   "summary_overall_rank": 898097,
   "years_active": 15
