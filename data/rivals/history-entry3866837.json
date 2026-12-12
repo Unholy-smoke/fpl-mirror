@@ -9,6 +9,11 @@
       "event": 7,
       "name": "wildcard",
       "time": "2026-10-13T22:03:54.022491Z"
+    },
+    {
+      "event": 15,
+      "name": "freehit",
+      "time": "2026-12-12T10:58:21.471203Z"
     }
   ],
   "current": [
@@ -221,6 +226,21 @@
       "rank_sort": 4807605,
       "total_points": 817,
       "value": 1026
+    },
+    {
+      "bank": 2,
+      "event": 15,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "overall_rank": 1386111,
+      "overall_rank_percentage": null,
+      "percentile_rank": null,
+      "points": 0,
+      "points_on_bench": 0,
+      "rank": null,
+      "rank_sort": null,
+      "total_points": 817,
+      "value": 1021
     }
   ],
   "past": [

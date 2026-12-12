@@ -1,5 +1,32 @@
 [
   {
+    "element_in": 223,
+    "element_in_cost": 63,
+    "element_out": 166,
+    "element_out_cost": 69,
+    "entry": 7519117,
+    "event": 15,
+    "time": "2026-12-12T11:52:46.056375Z"
+  },
+  {
+    "element_in": 106,
+    "element_in_cost": 77,
+    "element_out": 79,
+    "element_out_cost": 66,
+    "entry": 7519117,
+    "event": 15,
+    "time": "2026-12-12T11:52:46.056168Z"
+  },
+  {
+    "element_in": 453,
+    "element_in_cost": 64,
+    "element_out": 154,
+    "element_out_cost": 95,
+    "entry": 7519117,
+    "event": 15,
+    "time": "2026-12-12T11:52:46.052731Z"
+  },
+  {
     "element_in": 366,
     "element_in_cost": 76,
     "element_out": 15,
