@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 15,
  "ft_for_gw": 16,
- "source_run_at": "2026-12-12T18:57:58Z",
+ "source_run_at": "2026-12-13T01:36:48Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -11,8 +11,8 @@
    "manager": "B Kites",
    "team_name": "Nwaneris Mate!",
    "rank": 1,
-   "total": 921,
-   "gw_points": 31,
+   "total": 915,
+   "gw_points": 25,
    "bank": 1.6,
    "free_transfers": 1,
    "transfers_total": 13,
@@ -32,7 +32,7 @@
     "wildcard",
     "bboost"
    ],
-   "selling_value": 100.3,
+   "selling_value": 100.4,
    "squad": [
     {
      "element_id": 109,
@@ -57,7 +57,7 @@
      "captain": false,
      "vice": false,
      "purchase": 8.0,
-     "now": 8.2,
+     "now": 8.3,
      "selling": 8.1,
      "purchase_source": "start price",
      "status": "a"
@@ -141,8 +141,8 @@
      "captain": false,
      "vice": true,
      "purchase": 6.3,
-     "now": 6.4,
-     "selling": 6.3,
+     "now": 6.5,
+     "selling": 6.4,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -252,8 +252,8 @@
    "manager": "ifor jones",
    "team_name": "Cene Juan Cene Jamal",
    "rank": 2,
-   "total": 867,
-   "gw_points": 29,
+   "total": 861,
+   "gw_points": 23,
    "bank": 0.2,
    "free_transfers": 5,
    "transfers_total": 9,
@@ -301,8 +301,8 @@
      "captain": false,
      "vice": false,
      "purchase": 7.9,
-     "now": 8.2,
-     "selling": 8.0,
+     "now": 8.3,
+     "selling": 8.1,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -483,8 +483,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.8,
-     "now": 7.0,
-     "selling": 6.9,
+     "now": 6.9,
+     "selling": 6.8,
      "purchase_source": "transfer log",
      "status": "a"
     }
@@ -496,8 +496,8 @@
    "manager": "Michael Jones",
    "team_name": "Ugarte Freund in Mee",
    "rank": 3,
-   "total": 867,
-   "gw_points": 32,
+   "total": 861,
+   "gw_points": 26,
    "bank": 1.0,
    "free_transfers": 2,
    "transfers_total": 13,
@@ -587,7 +587,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.2,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.3,
      "purchase_source": "transfer log",
      "status": "a"
@@ -699,7 +699,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.8,
+     "now": 6.7,
      "selling": 6.5,
      "purchase_source": "transfer log",
      "status": "a"
@@ -740,8 +740,8 @@
    "manager": "Ken Wan",
    "team_name": "The Special Wan",
    "rank": 4,
-   "total": 833,
-   "gw_points": 35,
+   "total": 827,
+   "gw_points": 29,
    "bank": 0.0,
    "free_transfers": 1,
    "transfers_total": 20,
@@ -789,7 +789,7 @@
      "captain": false,
      "vice": false,
      "purchase": 8.0,
-     "now": 8.2,
+     "now": 8.3,
      "selling": 8.1,
      "purchase_source": "transfer log",
      "status": "a"
@@ -845,7 +845,7 @@
      "captain": false,
      "vice": true,
      "purchase": 6.0,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.2,
      "purchase_source": "transfer log",
      "status": "a"
@@ -957,7 +957,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.8,
+     "now": 6.7,
      "selling": 6.5,
      "purchase_source": "transfer log",
      "status": "a"
@@ -984,8 +984,8 @@
    "manager": "Craig Bowen",
    "team_name": "The Krejci Gang",
    "rank": 5,
-   "total": 829,
-   "gw_points": 12,
+   "total": 826,
+   "gw_points": 9,
    "bank": 0.2,
    "free_transfers": 4,
    "transfers_total": 9,
@@ -1008,7 +1008,7 @@
    "chips_held_now": [
     "3xc"
    ],
-   "selling_value": 100.2,
+   "selling_value": 100.1,
    "squad": [
     {
      "element_id": 1,
@@ -1075,7 +1075,7 @@
      "captain": true,
      "vice": false,
      "purchase": 11.6,
-     "now": 11.6,
+     "now": 11.7,
      "selling": 11.6,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1103,7 +1103,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.4,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.4,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1159,7 +1159,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.3,
+     "now": 6.4,
      "selling": 6.3,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1187,8 +1187,8 @@
      "captain": false,
      "vice": false,
      "purchase": 4.0,
-     "now": 4.0,
-     "selling": 4.0,
+     "now": 3.9,
+     "selling": 3.9,
      "purchase_source": "start price",
      "status": "a"
     },
@@ -1228,8 +1228,8 @@
    "manager": "Dean Barr",
    "team_name": "Dean's Team",
    "rank": 6,
-   "total": 789,
-   "gw_points": 25,
+   "total": 791,
+   "gw_points": 27,
    "bank": 3.4,
    "free_transfers": 4,
    "transfers_total": 10,
@@ -1246,7 +1246,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 97.0,
+   "selling_value": 96.9,
    "squad": [
     {
      "element_id": 496,
@@ -1397,7 +1397,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.8,
+     "now": 6.7,
      "selling": 6.5,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1439,8 +1439,8 @@
      "captain": false,
      "vice": false,
      "purchase": 4.0,
-     "now": 3.9,
-     "selling": 3.9,
+     "now": 3.8,
+     "selling": 3.8,
      "purchase_source": "start price",
      "status": "a"
     },
@@ -1466,8 +1466,8 @@
    "manager": "Chris Hodierne",
    "team_name": "JesusSelsPopeSenesi",
    "rank": 7,
-   "total": 741,
-   "gw_points": 23,
+   "total": 735,
+   "gw_points": 17,
    "bank": 0.1,
    "free_transfers": 2,
    "transfers_total": 16,
@@ -1480,7 +1480,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 100.3,
+   "selling_value": 100.2,
    "squad": [
     {
      "element_id": 1,
@@ -1561,8 +1561,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.4,
-     "now": 7.0,
-     "selling": 6.7,
+     "now": 6.9,
+     "selling": 6.6,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1631,7 +1631,7 @@
      "captain": false,
      "vice": true,
      "purchase": 6.7,
-     "now": 6.8,
+     "now": 6.7,
      "selling": 6.7,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1700,8 +1700,8 @@
    "manager": "Richard Wisdom",
    "team_name": "WhenTheYrEndsIn7",
    "rank": 8,
-   "total": 737,
-   "gw_points": 24,
+   "total": 731,
+   "gw_points": 18,
    "bank": 3.0,
    "free_transfers": 4,
    "transfers_total": 11,
@@ -1813,7 +1813,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.2,
-     "now": 6.2,
+     "now": 6.3,
      "selling": 6.2,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1897,7 +1897,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.1,
-     "now": 7.0,
+     "now": 6.9,
      "selling": 6.5,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1959,7 +1959,7 @@
     "freehit",
     "3xc"
    ],
-   "selling_value": 92.6,
+   "selling_value": 92.5,
    "squad": [
     {
      "element_id": 109,
@@ -2068,7 +2068,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.4,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.4,
      "purchase_source": "transfer log",
      "status": "a"
@@ -2110,7 +2110,7 @@
      "captain": true,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.3,
+     "now": 6.4,
      "selling": 6.3,
      "purchase_source": "transfer log",
      "status": "a"
@@ -2152,8 +2152,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.2,
-     "now": 7.0,
-     "selling": 6.6,
+     "now": 6.9,
+     "selling": 6.5,
      "purchase_source": "transfer log",
      "status": "a"
     },
