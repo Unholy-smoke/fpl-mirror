@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-13T18:27:32Z",
+  "last_updated_data": "2026-12-13T22:47:28Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -72,12 +72,12 @@
         "club_badge_src": null,
         "entry": 3866837,
         "entry_name": "The Krejci Gang",
-        "event_total": 19,
+        "event_total": 38,
         "last_rank": 4,
         "player_name": "Craig Bowen",
         "rank": 5,
         "rank_sort": 5,
-        "total": 836
+        "total": 855
       },
       {
         "club_badge_src": null,
@@ -116,12 +116,12 @@
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 38,
+        "event_total": 64,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 687
+        "total": 713
       }
     ]
   }

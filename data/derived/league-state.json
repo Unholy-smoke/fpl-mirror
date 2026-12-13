@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 15,
  "ft_for_gw": 16,
- "source_run_at": "2026-12-13T18:30:25Z",
+ "source_run_at": "2026-12-13T22:47:51Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -984,8 +984,8 @@
    "manager": "Craig Bowen",
    "team_name": "The Krejci Gang",
    "rank": 5,
-   "total": 836,
-   "gw_points": 19,
+   "total": 855,
+   "gw_points": 38,
    "bank": 0.2,
    "free_transfers": 4,
    "transfers_total": 9,
@@ -1134,7 +1134,7 @@
      "now": 7.8,
      "selling": 7.8,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 411,
@@ -1938,8 +1938,8 @@
    "manager": "Matt Fox",
    "team_name": "Zero Fox Given",
    "rank": 9,
-   "total": 687,
-   "gw_points": 38,
+   "total": 713,
+   "gw_points": 64,
    "bank": 7.5,
    "free_transfers": 1,
    "transfers_total": 21,
