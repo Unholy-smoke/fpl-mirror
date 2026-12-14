@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 15,
  "ft_for_gw": 16,
- "source_run_at": "2026-12-13T22:47:51Z",
+ "source_run_at": "2026-12-14T01:23:51Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -32,7 +32,7 @@
     "wildcard",
     "bboost"
    ],
-   "selling_value": 100.4,
+   "selling_value": 100.3,
    "squad": [
     {
      "element_id": 109,
@@ -183,8 +183,8 @@
      "captain": false,
      "vice": false,
      "purchase": 9.4,
-     "now": 9.4,
-     "selling": 9.4,
+     "now": 9.3,
+     "selling": 9.3,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -483,7 +483,7 @@
      "captain": false,
      "vice": false,
      "purchase": 5.8,
-     "now": 5.8,
+     "now": 5.9,
      "selling": 5.8,
      "purchase_source": "transfer log",
      "status": "a"
@@ -520,7 +520,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 100.3,
+   "selling_value": 100.4,
    "squad": [
     {
      "element_id": 1,
@@ -657,8 +657,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.0,
-     "now": 6.3,
-     "selling": 6.1,
+     "now": 6.4,
+     "selling": 6.2,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -764,7 +764,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 103.1,
+   "selling_value": 103.2,
    "squad": [
     {
      "element_id": 1,
@@ -943,8 +943,8 @@
      "captain": false,
      "vice": false,
      "purchase": 5.7,
-     "now": 5.8,
-     "selling": 5.7,
+     "now": 5.9,
+     "selling": 5.8,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1246,7 +1246,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 96.9,
+   "selling_value": 96.7,
    "squad": [
     {
      "element_id": 496,
@@ -1369,8 +1369,8 @@
      "captain": false,
      "vice": false,
      "purchase": 9.0,
-     "now": 9.4,
-     "selling": 9.2,
+     "now": 9.3,
+     "selling": 9.1,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1425,8 +1425,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.0,
-     "now": 5.9,
-     "selling": 5.9,
+     "now": 5.8,
+     "selling": 5.8,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1691,7 +1691,7 @@
      "captain": false,
      "vice": false,
      "purchase": 5.8,
-     "now": 5.8,
+     "now": 5.9,
      "selling": 5.8,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1718,7 +1718,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 100.2,
+   "selling_value": 100.0,
    "squad": [
     {
      "element_id": 1,
@@ -1841,8 +1841,8 @@
      "captain": false,
      "vice": false,
      "purchase": 9.5,
-     "now": 9.4,
-     "selling": 9.4,
+     "now": 9.3,
+     "selling": 9.3,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1925,8 +1925,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.2,
-     "now": 5.9,
-     "selling": 5.9,
+     "now": 5.8,
+     "selling": 5.8,
      "purchase_source": "transfer log",
      "status": "a"
     }
@@ -1959,7 +1959,7 @@
     "freehit",
     "3xc"
    ],
-   "selling_value": 92.5,
+   "selling_value": 92.4,
    "squad": [
     {
      "element_id": 109,
@@ -2096,8 +2096,8 @@
      "captain": false,
      "vice": false,
      "purchase": 9.2,
-     "now": 9.4,
-     "selling": 9.3,
+     "now": 9.3,
+     "selling": 9.2,
      "purchase_source": "transfer log",
      "status": "a"
     },
