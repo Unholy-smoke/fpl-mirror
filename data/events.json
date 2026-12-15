@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:45:59Z",
-  "total_players": 11423903,
+  "generated_at": "2026-12-15T12:14:44Z",
+  "total_players": 11424185,
   "current_event": 15,
   "next_event": 16,
   "next_deadline_utc": "2026-12-19T11:00:00Z",
@@ -222,7 +222,7 @@
       "is_current": true,
       "is_next": false,
       "is_previous": false,
-      "finished": false,
+      "finished": true,
       "data_checked": false,
       "average_entry_score": 55,
       "highest_score": 145,
