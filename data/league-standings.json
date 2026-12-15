@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-15T07:03:01Z",
+  "last_updated_data": "2026-12-15T10:42:49Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -50,12 +50,12 @@
         "club_badge_src": null,
         "entry": 1539533,
         "entry_name": "Cene Juan Cene Jamal",
-        "event_total": 56,
+        "event_total": 57,
         "last_rank": 2,
         "player_name": "ifor jones",
         "rank": 3,
         "rank_sort": 3,
-        "total": 894
+        "total": 895
       },
       {
         "club_badge_src": null,
@@ -83,45 +83,45 @@
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 48,
+        "event_total": 46,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 6,
         "rank_sort": 6,
-        "total": 812
+        "total": 810
       },
       {
         "club_badge_src": null,
         "entry": 6231483,
         "entry_name": "WhenTheYrEndsIn7",
-        "event_total": 72,
+        "event_total": 75,
         "last_rank": 8,
         "player_name": "Richard Wisdom",
         "rank": 7,
         "rank_sort": 7,
-        "total": 785
+        "total": 788
       },
       {
         "club_badge_src": null,
         "entry": 7307209,
         "entry_name": "JesusSelsPopeSenesi",
-        "event_total": 41,
+        "event_total": 51,
         "last_rank": 7,
         "player_name": "Chris Hodierne",
         "rank": 8,
         "rank_sort": 8,
-        "total": 759
+        "total": 769
       },
       {
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 64,
+        "event_total": 74,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 713
+        "total": 723
       }
     ]
   }
