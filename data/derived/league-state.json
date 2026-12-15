@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 15,
  "ft_for_gw": 16,
- "source_run_at": "2026-12-14T20:03:28Z",
+ "source_run_at": "2026-12-15T03:31:58Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -113,7 +113,7 @@
      "captain": false,
      "vice": false,
      "purchase": 8.0,
-     "now": 8.0,
+     "now": 8.1,
      "selling": 8.0,
      "purchase_source": "transfer log",
      "status": "a"
@@ -252,8 +252,8 @@
    "manager": "Michael Jones",
    "team_name": "Ugarte Freund in Mee",
    "rank": 2,
-   "total": 903,
-   "gw_points": 68,
+   "total": 904,
+   "gw_points": 69,
    "bank": 1.0,
    "free_transfers": 2,
    "transfers_total": 13,
@@ -276,7 +276,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 100.7,
+   "selling_value": 100.9,
    "squad": [
     {
      "element_id": 1,
@@ -385,8 +385,8 @@
      "captain": false,
      "vice": false,
      "purchase": 7.5,
-     "now": 8.0,
-     "selling": 7.7,
+     "now": 8.1,
+     "selling": 7.8,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -469,8 +469,8 @@
      "captain": false,
      "vice": false,
      "purchase": 5.0,
-     "now": 5.3,
-     "selling": 5.1,
+     "now": 5.4,
+     "selling": 5.2,
      "purchase_source": "start price",
      "status": "a"
     },
@@ -590,7 +590,7 @@
      "now": 5.3,
      "selling": 5.2,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 481,
@@ -873,7 +873,7 @@
      "captain": false,
      "vice": false,
      "purchase": 7.4,
-     "now": 8.0,
+     "now": 8.1,
      "selling": 7.7,
      "purchase_source": "transfer log",
      "status": "a"
@@ -984,8 +984,8 @@
    "manager": "Craig Bowen",
    "team_name": "The Krejci Gang",
    "rank": 5,
-   "total": 856,
-   "gw_points": 39,
+   "total": 857,
+   "gw_points": 40,
    "bank": 0.2,
    "free_transfers": 4,
    "transfers_total": 9,
@@ -1036,7 +1036,7 @@
      "now": 5.3,
      "selling": 5.1,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 115,
@@ -1228,8 +1228,8 @@
    "manager": "Dean Barr",
    "team_name": "Dean's Team",
    "rank": 6,
-   "total": 813,
-   "gw_points": 49,
+   "total": 812,
+   "gw_points": 48,
    "bank": 3.4,
    "free_transfers": 4,
    "transfers_total": 10,
@@ -1246,7 +1246,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 96.7,
+   "selling_value": 96.6,
    "squad": [
     {
      "element_id": 496,
@@ -1285,8 +1285,8 @@
      "captain": false,
      "vice": false,
      "purchase": 4.5,
-     "now": 4.7,
-     "selling": 4.6,
+     "now": 4.6,
+     "selling": 4.5,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1526,7 +1526,7 @@
      "now": 5.3,
      "selling": 5.1,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 115,
@@ -1757,8 +1757,8 @@
      "captain": false,
      "vice": false,
      "purchase": 4.8,
-     "now": 4.7,
-     "selling": 4.7,
+     "now": 4.6,
+     "selling": 4.6,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1813,8 +1813,8 @@
      "captain": false,
      "vice": false,
      "purchase": 7.7,
-     "now": 8.0,
-     "selling": 7.8,
+     "now": 8.1,
+     "selling": 7.9,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1987,7 +1987,7 @@
      "now": 5.3,
      "selling": 5.1,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 449,
@@ -2040,7 +2040,7 @@
      "captain": false,
      "vice": false,
      "purchase": 7.6,
-     "now": 8.0,
+     "now": 8.1,
      "selling": 7.8,
      "purchase_source": "transfer log",
      "status": "a"

@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-14T20:02:58Z",
+  "last_updated_data": "2026-12-15T03:27:24Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -39,12 +39,12 @@
         "club_badge_src": null,
         "entry": 118670,
         "entry_name": "Ugarte Freund in Mee",
-        "event_total": 68,
+        "event_total": 69,
         "last_rank": 3,
         "player_name": "Michael Jones",
         "rank": 2,
         "rank_sort": 2,
-        "total": 903
+        "total": 904
       },
       {
         "club_badge_src": null,
@@ -72,23 +72,23 @@
         "club_badge_src": null,
         "entry": 3866837,
         "entry_name": "The Krejci Gang",
-        "event_total": 39,
+        "event_total": 40,
         "last_rank": 4,
         "player_name": "Craig Bowen",
         "rank": 5,
         "rank_sort": 5,
-        "total": 856
+        "total": 857
       },
       {
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 49,
+        "event_total": 48,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 6,
         "rank_sort": 6,
-        "total": 813
+        "total": 812
       },
       {
         "club_badge_src": null,
