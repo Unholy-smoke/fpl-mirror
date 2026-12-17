@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 15,
  "ft_for_gw": 16,
- "source_run_at": "2026-12-17T07:12:59Z",
+ "source_run_at": "2026-12-17T10:35:59Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -249,7 +249,7 @@
   {
    "entry": 118670,
    "is_ben": true,
-   "manager": "Michael Jones",
+   "manager": "Maurice O'Jones",
    "team_name": "Ugarte Freund in Mee",
    "rank": 2,
    "total": 904,
