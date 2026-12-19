@@ -1,5 +1,14 @@
 [
   {
+    "element_in": 385,
+    "element_in_cost": 52,
+    "element_out": 497,
+    "element_out_cost": 38,
+    "entry": 8280153,
+    "event": 16,
+    "time": "2026-12-19T00:46:28.673185Z"
+  },
+  {
     "element_in": 106,
     "element_in_cost": 77,
     "element_out": 346,
