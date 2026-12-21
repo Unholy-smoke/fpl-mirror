@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 16,
  "ft_for_gw": 17,
- "source_run_at": "2026-12-20T21:56:33Z",
+ "source_run_at": "2026-12-21T00:33:40Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -186,7 +186,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.0,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.2,
      "purchase_source": "transfer log",
      "status": "a"
@@ -523,7 +523,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 99.6,
+   "selling_value": 99.7,
    "squad": [
     {
      "element_id": 385,
@@ -618,8 +618,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.8,
-     "now": 6.7,
-     "selling": 6.7,
+     "now": 6.8,
+     "selling": 6.8,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -660,7 +660,7 @@
      "captain": false,
      "vice": false,
      "purchase": 6.0,
-     "now": 6.4,
+     "now": 6.5,
      "selling": 6.2,
      "purchase_source": "transfer log",
      "status": "a"
@@ -767,7 +767,7 @@
    "chips_held_now": [
     "freehit"
    ],
-   "selling_value": 102.8,
+   "selling_value": 102.9,
    "squad": [
     {
      "element_id": 1,
@@ -918,8 +918,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.3,
-     "now": 6.4,
-     "selling": 6.3,
+     "now": 6.5,
+     "selling": 6.4,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1726,7 +1726,7 @@
     "bboost",
     "3xc"
    ],
-   "selling_value": 99.1,
+   "selling_value": 99.3,
    "squad": [
     {
      "element_id": 1,
@@ -1793,8 +1793,8 @@
      "captain": false,
      "vice": false,
      "purchase": 6.6,
-     "now": 6.7,
-     "selling": 6.6,
+     "now": 6.8,
+     "selling": 6.7,
      "purchase_source": "transfer log",
      "status": "a"
     },
@@ -1849,8 +1849,8 @@
      "captain": false,
      "vice": true,
      "purchase": 6.3,
-     "now": 6.4,
-     "selling": 6.3,
+     "now": 6.5,
+     "selling": 6.4,
      "purchase_source": "transfer log",
      "status": "a"
     },
