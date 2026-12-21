@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-21T19:27:36Z",
+  "last_updated_data": "2026-12-21T21:38:26Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -39,23 +39,23 @@
         "club_badge_src": null,
         "entry": 118670,
         "entry_name": "Ugarte Freund in Mee",
-        "event_total": 89,
+        "event_total": 91,
         "last_rank": 2,
         "player_name": "Maurice O'Jones",
         "rank": 2,
         "rank_sort": 2,
-        "total": 993
+        "total": 995
       },
       {
         "club_badge_src": null,
         "entry": 1539533,
         "entry_name": "Cene Juan Cene Jamal",
-        "event_total": 87,
+        "event_total": 89,
         "last_rank": 3,
         "player_name": "ifor jones",
         "rank": 3,
         "rank_sort": 3,
-        "total": 982
+        "total": 984
       },
       {
         "club_badge_src": null,
@@ -72,34 +72,34 @@
         "club_badge_src": null,
         "entry": 3866837,
         "entry_name": "The Krejci Gang",
-        "event_total": 77,
+        "event_total": 84,
         "last_rank": 5,
         "player_name": "Craig Bowen",
         "rank": 5,
         "rank_sort": 5,
-        "total": 934
+        "total": 941
       },
       {
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 84,
+        "event_total": 86,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 6,
         "rank_sort": 6,
-        "total": 894
+        "total": 896
       },
       {
         "club_badge_src": null,
         "entry": 6231483,
         "entry_name": "WhenTheYrEndsIn7",
-        "event_total": 64,
+        "event_total": 77,
         "last_rank": 7,
         "player_name": "Richard Wisdom",
         "rank": 7,
         "rank_sort": 7,
-        "total": 852
+        "total": 865
       },
       {
         "club_badge_src": null,
@@ -116,12 +116,12 @@
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 85,
+        "event_total": 87,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 808
+        "total": 810
       }
     ]
   }
