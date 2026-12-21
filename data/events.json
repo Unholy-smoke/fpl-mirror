@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:38:48Z",
-  "total_players": 11463569,
+  "generated_at": "2026-12-21T22:45:23Z",
+  "total_players": 11463962,
   "current_event": 16,
   "next_event": 17,
   "next_deadline_utc": "2026-12-26T11:00:00Z",
@@ -239,8 +239,8 @@
       "is_previous": false,
       "finished": false,
       "data_checked": false,
-      "average_entry_score": 62,
-      "highest_score": 151,
+      "average_entry_score": 65,
+      "highest_score": 155,
       "transfers_made": 9297576,
       "most_captained": 411,
       "most_selected": 411
