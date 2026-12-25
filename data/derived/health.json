@@ -1,12 +1,12 @@
 {
- "checked_utc": "2026-12-25T07:39:10Z",
- "snapshot_run_at": "2026-12-25T07:38:30Z",
+ "checked_utc": "2026-12-25T11:08:32Z",
+ "snapshot_run_at": "2026-12-25T11:07:55Z",
  "worst": "OK",
  "results": [
   {
    "level": "OK",
    "check": "freshness",
-   "msg": "last snapshot 2026-12-25T07:38:30Z (Fri 25 Dec 07:38 GMT), 0.0h old"
+   "msg": "last snapshot 2026-12-25T11:07:55Z (Fri 25 Dec 11:07 GMT), 0.0h old"
   },
   {
    "level": "OK",
@@ -21,7 +21,7 @@
   {
    "level": "OK",
    "check": "progress",
-   "msg": "2026-12-25.csv: 2 stamps, rows/stamp [686]; newest stamp matches bootstrap (686 elements)"
+   "msg": "2026-12-25.csv: 3 stamps, rows/stamp [686]; newest stamp matches bootstrap (686 elements)"
   },
   {
    "level": "OK",
