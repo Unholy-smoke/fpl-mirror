@@ -1,5 +1,50 @@
 [
   {
+    "element_in": 52,
+    "element_in_cost": 51,
+    "element_out": 68,
+    "element_out_cost": 66,
+    "entry": 7307209,
+    "event": 17,
+    "time": "2026-12-25T22:29:42.646438Z"
+  },
+  {
+    "element_in": 334,
+    "element_in_cost": 55,
+    "element_out": 304,
+    "element_out_cost": 39,
+    "entry": 7307209,
+    "event": 17,
+    "time": "2026-12-25T22:29:42.646332Z"
+  },
+  {
+    "element_in": 279,
+    "element_in_cost": 42,
+    "element_out": 32,
+    "element_out_cost": 43,
+    "entry": 7307209,
+    "event": 17,
+    "time": "2026-12-25T22:29:42.646213Z"
+  },
+  {
+    "element_in": 109,
+    "element_in_cost": 50,
+    "element_out": 496,
+    "element_out_cost": 45,
+    "entry": 7307209,
+    "event": 17,
+    "time": "2026-12-25T22:29:42.646047Z"
+  },
+  {
+    "element_in": 165,
+    "element_in_cost": 75,
+    "element_out": 79,
+    "element_out_cost": 67,
+    "entry": 7307209,
+    "event": 17,
+    "time": "2026-12-25T22:10:06.815301Z"
+  },
+  {
     "element_in": 346,
     "element_in_cost": 63,
     "element_out": 379,

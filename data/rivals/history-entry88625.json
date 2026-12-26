@@ -9,6 +9,11 @@
       "event": 16,
       "name": "3xc",
       "time": "2026-12-19T00:16:24.907368Z"
+    },
+    {
+      "event": 17,
+      "name": "freehit",
+      "time": "2026-12-26T09:32:40.224996Z"
     }
   ],
   "current": [
@@ -249,6 +254,21 @@
       "points_on_bench": 4,
       "rank": 1842805,
       "rank_sort": 1843253,
+      "total_points": 898,
+      "value": 1019
+    },
+    {
+      "bank": 23,
+      "event": 17,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "overall_rank": 3596078,
+      "overall_rank_percentage": null,
+      "percentile_rank": null,
+      "points": 0,
+      "points_on_bench": 0,
+      "rank": null,
+      "rank_sort": null,
       "total_points": 898,
       "value": 1019
     }

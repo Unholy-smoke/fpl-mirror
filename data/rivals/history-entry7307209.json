@@ -1,5 +1,11 @@
 {
-  "chips": [],
+  "chips": [
+    {
+      "event": 17,
+      "name": "wildcard",
+      "time": "2026-12-25T22:13:32.942070Z"
+    }
+  ],
   "current": [
     {
       "bank": 0,
@@ -238,6 +244,21 @@
       "points_on_bench": 10,
       "rank": 3108125,
       "rank_sort": 3116138,
+      "total_points": 846,
+      "value": 1026
+    },
+    {
+      "bank": 1,
+      "event": 17,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "overall_rank": 5549997,
+      "overall_rank_percentage": null,
+      "percentile_rank": null,
+      "points": 0,
+      "points_on_bench": 0,
+      "rank": null,
+      "rank_sort": null,
       "total_points": 846,
       "value": 1026
     }
