@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-27T14:28:35Z",
+  "last_updated_data": "2026-12-27T16:38:34Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -50,78 +50,78 @@
         "club_badge_src": null,
         "entry": 118670,
         "entry_name": "Ugarte Freund in Mee",
-        "event_total": 37,
+        "event_total": 38,
         "last_rank": 2,
         "player_name": "Maurice O'Jones",
         "rank": 3,
         "rank_sort": 3,
-        "total": 1032
+        "total": 1033
       },
       {
         "club_badge_src": null,
         "entry": 3866837,
         "entry_name": "The Krejci Gang",
-        "event_total": 67,
+        "event_total": 76,
         "last_rank": 5,
         "player_name": "Craig Bowen",
         "rank": 4,
         "rank_sort": 4,
-        "total": 1012
+        "total": 1021
       },
       {
         "club_badge_src": null,
         "entry": 10324,
         "entry_name": "The Special Wan",
-        "event_total": 46,
+        "event_total": 47,
         "last_rank": 4,
         "player_name": "Ken Wan",
         "rank": 5,
         "rank_sort": 5,
-        "total": 993
+        "total": 994
       },
       {
         "club_badge_src": null,
         "entry": 6231483,
         "entry_name": "WhenTheYrEndsIn7",
-        "event_total": 86,
+        "event_total": 95,
         "last_rank": 7,
         "player_name": "Richard Wisdom",
         "rank": 6,
         "rank_sort": 6,
-        "total": 957
+        "total": 966
       },
       {
         "club_badge_src": null,
         "entry": 88625,
         "entry_name": "Dean's Team",
-        "event_total": 34,
+        "event_total": 49,
         "last_rank": 6,
         "player_name": "Dean Barr",
         "rank": 7,
         "rank_sort": 7,
-        "total": 932
+        "total": 947
       },
       {
         "club_badge_src": null,
         "entry": 7307209,
         "entry_name": "JesusSelsPopeSenesi",
-        "event_total": 53,
+        "event_total": 66,
         "last_rank": 8,
         "player_name": "Chris Hodierne",
         "rank": 8,
         "rank_sort": 8,
-        "total": 899
+        "total": 912
       },
       {
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 44,
+        "event_total": 53,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 853
+        "total": 862
       }
     ]
   }

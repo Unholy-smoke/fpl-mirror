@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 17,
  "ft_for_gw": 18,
- "source_run_at": "2026-12-27T14:28:43Z",
+ "source_run_at": "2026-12-27T16:40:49Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -499,8 +499,8 @@
    "manager": "Maurice O'Jones",
    "team_name": "Ugarte Freund in Mee",
    "rank": 3,
-   "total": 1032,
-   "gw_points": 37,
+   "total": 1033,
+   "gw_points": 38,
    "bank": 1.0,
    "free_transfers": 2,
    "transfers_total": 15,
@@ -743,8 +743,8 @@
    "manager": "Craig Bowen",
    "team_name": "The Krejci Gang",
    "rank": 4,
-   "total": 1012,
-   "gw_points": 67,
+   "total": 1021,
+   "gw_points": 76,
    "bank": 0.1,
    "free_transfers": 4,
    "transfers_total": 11,
@@ -989,8 +989,8 @@
    "manager": "Ken Wan",
    "team_name": "The Special Wan",
    "rank": 5,
-   "total": 993,
-   "gw_points": 46,
+   "total": 994,
+   "gw_points": 47,
    "bank": 1.1,
    "free_transfers": 1,
    "transfers_total": 23,
@@ -1233,8 +1233,8 @@
    "manager": "Richard Wisdom",
    "team_name": "WhenTheYrEndsIn7",
    "rank": 6,
-   "total": 957,
-   "gw_points": 86,
+   "total": 966,
+   "gw_points": 95,
    "bank": 0.7,
    "free_transfers": 2,
    "transfers_total": 15,
@@ -1436,7 +1436,7 @@
      "now": 7.6,
      "selling": 7.5,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 95,
@@ -1474,8 +1474,8 @@
    "manager": "Dean Barr",
    "team_name": "Dean's Team",
    "rank": 7,
-   "total": 932,
-   "gw_points": 34,
+   "total": 947,
+   "gw_points": 49,
    "bank": 2.3,
    "free_transfers": 3,
    "transfers_total": 12,
@@ -1652,7 +1652,7 @@
      "now": 7.6,
      "selling": 7.5,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 497,
@@ -1718,8 +1718,8 @@
    "manager": "Chris Hodierne",
    "team_name": "JesusSelsPopeSenesi",
    "rank": 8,
-   "total": 899,
-   "gw_points": 53,
+   "total": 912,
+   "gw_points": 66,
    "bank": 0.1,
    "free_transfers": 1,
    "transfers_total": 19,
@@ -1890,7 +1890,7 @@
      "now": 7.6,
      "selling": 7.5,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 109,
@@ -1956,8 +1956,8 @@
    "manager": "Matt Fox",
    "team_name": "Zero Fox Given",
    "rank": 9,
-   "total": 853,
-   "gw_points": 44,
+   "total": 862,
+   "gw_points": 53,
    "bank": 2.0,
    "free_transfers": 1,
    "transfers_total": 24,
@@ -2131,7 +2131,7 @@
      "now": 7.6,
      "selling": 7.5,
      "purchase_source": "transfer log",
-     "status": "a"
+     "status": "d"
     },
     {
      "element_id": 597,
