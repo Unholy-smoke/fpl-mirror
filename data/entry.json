@@ -37,9 +37,9 @@
             "last_rank": 126537,
             "league_id": 16,
             "phase": 1,
-            "rank": 149504,
-            "rank_count": 1860383,
-            "rank_sort": 149522,
+            "rank": 149510,
+            "rank_count": 1860517,
+            "rank_sort": 149528,
             "total": 1054
           },
           {
@@ -48,9 +48,9 @@
             "last_rank": 299523,
             "league_id": 16,
             "phase": 6,
-            "rank": 398201,
+            "rank": 398210,
             "rank_count": 1860517,
-            "rank_sort": 398246,
+            "rank_sort": 398255,
             "total": 312
           },
           {
@@ -59,9 +59,9 @@
             "last_rank": 240730,
             "league_id": 16,
             "phase": 12,
-            "rank": 412873,
+            "rank": 412882,
             "rank_count": 1860517,
-            "rank_sort": 413047,
+            "rank_sort": 413056,
             "total": 150
           }
         ],
@@ -75,7 +75,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 126537,
         "entry_percentile_rank": 10,
-        "entry_rank": 149504,
+        "entry_rank": 149510,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 16,
@@ -83,7 +83,7 @@
         "max_entries": null,
         "name": "Man Utd",
         "rank": null,
-        "rank_count": 1860383,
+        "rank_count": 1860517,
         "scoring": "c",
         "short_name": "team-16",
         "start_event": 1
@@ -155,9 +155,9 @@
             "last_rank": 693597,
             "league_id": 276,
             "phase": 1,
-            "rank": 828464,
-            "rank_count": 8882000,
-            "rank_sort": 828597,
+            "rank": 828462,
+            "rank_count": 8881851,
+            "rank_sort": 828595,
             "total": 1054
           },
           {
@@ -177,9 +177,9 @@
             "last_rank": 1197850,
             "league_id": 276,
             "phase": 12,
-            "rank": 2076752,
+            "rank": 2076751,
             "rank_count": 8881851,
-            "rank_sort": 2077624,
+            "rank_sort": 2077623,
             "total": 150
           }
         ],
@@ -193,7 +193,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 693597,
         "entry_percentile_rank": 10,
-        "entry_rank": 828464,
+        "entry_rank": 828462,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 276,
@@ -201,7 +201,7 @@
         "max_entries": null,
         "name": "Gameweek 1",
         "rank": null,
-        "rank_count": 8882000,
+        "rank_count": 8881851,
         "scoring": "c",
         "short_name": "event-1",
         "start_event": 1
@@ -214,9 +214,9 @@
             "last_rank": 693968,
             "league_id": 314,
             "phase": 1,
-            "rank": 829072,
-            "rank_count": 11422667,
-            "rank_sort": 829205,
+            "rank": 829070,
+            "rank_count": 11422412,
+            "rank_sort": 829203,
             "total": 1054
           },
           {
@@ -252,7 +252,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 693968,
         "entry_percentile_rank": 10,
-        "entry_rank": 829072,
+        "entry_rank": 829070,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 314,
@@ -260,7 +260,7 @@
         "max_entries": null,
         "name": "Overall",
         "rank": null,
-        "rank_count": 11422667,
+        "rank_count": 11422412,
         "scoring": "c",
         "short_name": "overall",
         "start_event": 1
@@ -450,9 +450,9 @@
             "last_rank": 1300521,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 1555062,
+            "rank": 1555060,
             "rank_count": 11422412,
-            "rank_sort": 1555200,
+            "rank_sort": 1555198,
             "total": 701
           },
           {
@@ -488,7 +488,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 1300521,
         "entry_percentile_rank": 15,
-        "entry_rank": 1555062,
+        "entry_rank": 1555060,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -554,8 +554,8 @@
   "player_region_name": "Afghanistan",
   "started_event": 1,
   "summary_event_points": 59,
-  "summary_event_rank": 5775696,
+  "summary_event_rank": 5775688,
   "summary_overall_points": 1054,
-  "summary_overall_rank": 829072,
+  "summary_overall_rank": 829070,
   "years_active": 15
 }

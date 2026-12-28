@@ -62164,19 +62164,19 @@
           },
           {
             "element": 480,
-            "value": 10
+            "value": 12
           },
           {
             "element": 478,
             "value": 8
           },
           {
-            "element": 486,
+            "element": 201,
             "value": 7
           },
           {
-            "element": 201,
-            "value": 6
+            "element": 486,
+            "value": 7
           },
           {
             "element": 472,
@@ -62552,7 +62552,7 @@
           },
           {
             "element": 10,
-            "value": 12
+            "value": 11
           },
           {
             "element": 9,
@@ -62716,11 +62716,11 @@
             "value": 13
           },
           {
-            "element": 202,
-            "value": 10
+            "element": 214,
+            "value": 11
           },
           {
-            "element": 214,
+            "element": 202,
             "value": 10
           },
           {
