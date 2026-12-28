@@ -37,9 +37,9 @@
             "last_rank": 126537,
             "league_id": 16,
             "phase": 1,
-            "rank": 149510,
+            "rank": 149515,
             "rank_count": 1860517,
-            "rank_sort": 149528,
+            "rank_sort": 149533,
             "total": 1054
           },
           {
@@ -48,9 +48,9 @@
             "last_rank": 299523,
             "league_id": 16,
             "phase": 6,
-            "rank": 398210,
+            "rank": 398216,
             "rank_count": 1860517,
-            "rank_sort": 398255,
+            "rank_sort": 398261,
             "total": 312
           },
           {
@@ -59,9 +59,9 @@
             "last_rank": 240730,
             "league_id": 16,
             "phase": 12,
-            "rank": 412882,
+            "rank": 412890,
             "rank_count": 1860517,
-            "rank_sort": 413056,
+            "rank_sort": 413064,
             "total": 150
           }
         ],
@@ -75,7 +75,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 126537,
         "entry_percentile_rank": 10,
-        "entry_rank": 149510,
+        "entry_rank": 149515,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 16,
@@ -166,9 +166,9 @@
             "last_rank": 1471384,
             "league_id": 276,
             "phase": 6,
-            "rank": 1983573,
+            "rank": 1983569,
             "rank_count": 8881851,
-            "rank_sort": 1983858,
+            "rank_sort": 1983854,
             "total": 312
           },
           {
@@ -177,9 +177,9 @@
             "last_rank": 1197850,
             "league_id": 276,
             "phase": 12,
-            "rank": 2076751,
+            "rank": 2076749,
             "rank_count": 8881851,
-            "rank_sort": 2077623,
+            "rank_sort": 2077621,
             "total": 150
           }
         ],
@@ -225,9 +225,9 @@
             "last_rank": 1604675,
             "league_id": 314,
             "phase": 6,
-            "rank": 2185779,
+            "rank": 2185777,
             "rank_count": 11422412,
-            "rank_sort": 2186064,
+            "rank_sort": 2186062,
             "total": 312
           },
           {
@@ -236,9 +236,9 @@
             "last_rank": 1307046,
             "league_id": 314,
             "phase": 12,
-            "rank": 2293782,
+            "rank": 2293781,
             "rank_count": 11422412,
-            "rank_sort": 2294654,
+            "rank_sort": 2294653,
             "total": 150
           }
         ],
@@ -450,9 +450,9 @@
             "last_rank": 1300521,
             "league_id": 2430021,
             "phase": 1,
-            "rank": 1555060,
+            "rank": 1555059,
             "rank_count": 11422412,
-            "rank_sort": 1555198,
+            "rank_sort": 1555197,
             "total": 701
           },
           {
@@ -461,9 +461,9 @@
             "last_rank": 1604675,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 2185779,
+            "rank": 2185777,
             "rank_count": 11422412,
-            "rank_sort": 2186064,
+            "rank_sort": 2186062,
             "total": 312
           },
           {
@@ -472,9 +472,9 @@
             "last_rank": 1307046,
             "league_id": 2430021,
             "phase": 12,
-            "rank": 2293782,
+            "rank": 2293781,
             "rank_count": 11422412,
-            "rank_sort": 2294654,
+            "rank_sort": 2294653,
             "total": 150
           }
         ],
@@ -488,7 +488,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 1300521,
         "entry_percentile_rank": 15,
-        "entry_rank": 1555060,
+        "entry_rank": 1555059,
         "featured_entry_ids": [],
         "has_cup": false,
         "id": 2430021,
@@ -554,7 +554,7 @@
   "player_region_name": "Afghanistan",
   "started_event": 1,
   "summary_event_points": 59,
-  "summary_event_rank": 5775688,
+  "summary_event_rank": 5775668,
   "summary_overall_points": 1054,
   "summary_overall_rank": 829070,
   "years_active": 15
