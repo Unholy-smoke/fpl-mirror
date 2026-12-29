@@ -273,12 +273,12 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "overall_rank": 6910334,
-      "overall_rank_percentage": null,
-      "percentile_rank": null,
-      "points": 0,
+      "overall_rank_percentage": "60",
+      "percentile_rank": 70,
+      "points": 11,
       "points_on_bench": 0,
-      "rank": null,
-      "rank_sort": null,
+      "rank": 7879860,
+      "rank_sort": 8151383,
       "total_points": 864,
       "value": 1025
     }
