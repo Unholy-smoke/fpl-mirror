@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 17,
  "ft_for_gw": 18,
- "source_run_at": "2026-12-28T23:19:07Z",
+ "source_run_at": "2026-12-29T00:15:15Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -576,7 +576,7 @@
      "captain": false,
      "vice": false,
      "purchase": 4.5,
-     "now": 4.5,
+     "now": 4.6,
      "selling": 4.5,
      "purchase_source": "transfer log",
      "status": "a"
@@ -1565,7 +1565,7 @@
      "captain": false,
      "vice": false,
      "purchase": 5.9,
-     "now": 5.9,
+     "now": 6.0,
      "selling": 5.9,
      "purchase_source": "transfer log",
      "status": "a"
