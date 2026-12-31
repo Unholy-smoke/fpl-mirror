@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T11:38:05Z",
-  "total_players": 11513667,
+  "generated_at": "2026-12-31T15:14:38Z",
+  "total_players": 11514994,
   "current_event": 18,
   "next_event": 19,
   "next_deadline_utc": "2027-01-01T18:30:00Z",
@@ -267,8 +267,8 @@
       "is_current": true,
       "is_next": false,
       "is_previous": false,
-      "finished": false,
-      "data_checked": false,
+      "finished": true,
+      "data_checked": true,
       "average_entry_score": 56,
       "highest_score": 140,
       "transfers_made": 11809013,
@@ -690,6 +690,12 @@
       "name": "Festive Fixtures",
       "start_event": 16,
       "stop_event": 19
+    },
+    {
+      "id": 13,
+      "name": "New Year League",
+      "start_event": 20,
+      "stop_event": 38
     }
   ]
 }
