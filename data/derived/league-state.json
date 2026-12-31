@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 18,
  "ft_for_gw": 19,
- "source_run_at": "2026-12-31T00:03:39Z",
+ "source_run_at": "2026-12-31T01:48:17Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -503,8 +503,8 @@
    "manager": "Maurice O'Jones",
    "team_name": "Ugarte Freund in Mee",
    "rank": 3,
-   "total": 1107,
-   "gw_points": 53,
+   "total": 1108,
+   "gw_points": 54,
    "bank": 0.6,
    "free_transfers": 2,
    "transfers_total": 16,

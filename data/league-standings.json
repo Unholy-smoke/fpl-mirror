@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-31T00:03:21Z",
+  "last_updated_data": "2026-12-31T01:48:08Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -50,12 +50,12 @@
         "club_badge_src": null,
         "entry": 118670,
         "entry_name": "Ugarte Freund in Mee",
-        "event_total": 53,
+        "event_total": 54,
         "last_rank": 3,
         "player_name": "Maurice O'Jones",
         "rank": 3,
         "rank_sort": 3,
-        "total": 1107
+        "total": 1108
       },
       {
         "club_badge_src": null,
