@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2026-12-31T07:53:15Z",
+  "last_updated_data": "2026-12-31T11:33:18Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -105,23 +105,23 @@
         "club_badge_src": null,
         "entry": 7307209,
         "entry_name": "JesusSelsPopeSenesi",
-        "event_total": 60,
+        "event_total": 66,
         "last_rank": 8,
         "player_name": "Chris Hodierne",
         "rank": 8,
         "rank_sort": 8,
-        "total": 980
+        "total": 986
       },
       {
         "club_badge_src": null,
         "entry": 7519117,
         "entry_name": "Zero Fox Given",
-        "event_total": 66,
+        "event_total": 82,
         "last_rank": 9,
         "player_name": "Matt Fox",
         "rank": 9,
         "rank_sort": 9,
-        "total": 930
+        "total": 946
       }
     ]
   }
