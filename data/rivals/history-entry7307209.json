@@ -4,6 +4,11 @@
       "event": 17,
       "name": "wildcard",
       "time": "2026-12-25T22:13:32.942070Z"
+    },
+    {
+      "event": 19,
+      "name": "bboost",
+      "time": "2027-01-01T18:15:13.841329Z"
     }
   ],
   "current": [
@@ -276,6 +281,21 @@
       "rank_sort": 2849404,
       "total_points": 986,
       "value": 1029
+    },
+    {
+      "bank": 1,
+      "event": 19,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "overall_rank": 4755546,
+      "overall_rank_percentage": null,
+      "percentile_rank": null,
+      "points": 0,
+      "points_on_bench": 0,
+      "rank": null,
+      "rank_sort": null,
+      "total_points": 986,
+      "value": 1034
     }
   ],
   "past": [
