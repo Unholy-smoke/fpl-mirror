@@ -1,12 +1,12 @@
 {
- "checked_utc": "2026-12-31T21:35:13Z",
- "snapshot_run_at": "2026-12-31T21:34:36Z",
- "worst": "OK",
+ "checked_utc": "2027-01-01T00:00:18Z",
+ "snapshot_run_at": "2026-12-31T23:59:42Z",
+ "worst": "WARN",
  "results": [
   {
    "level": "OK",
    "check": "freshness",
-   "msg": "last snapshot 2026-12-31T21:34:36Z (Thu 31 Dec 21:34 GMT), 0.0h old"
+   "msg": "last snapshot 2026-12-31T23:59:42Z (Thu 31 Dec 23:59 GMT), 0.0h old"
   },
   {
    "level": "OK",
@@ -19,9 +19,9 @@
    "msg": "9 entries, GW18 picks + transfers present for all"
   },
   {
-   "level": "OK",
+   "level": "WARN",
    "check": "progress",
-   "msg": "2026-12-31.csv: 8 stamps, rows/stamp [695]; newest stamp matches bootstrap (695 elements)"
+   "msg": "no file for today (2027-01-01) yet; newest 2026-12-31.csv: 9 stamps, rows/stamp [695]; newest stamp matches bootstrap (695 elements)"
   },
   {
    "level": "OK",
