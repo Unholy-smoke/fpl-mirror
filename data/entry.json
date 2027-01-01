@@ -38,9 +38,9 @@
             "last_rank": 152668,
             "league_id": 16,
             "phase": 1,
-            "rank": 192776,
+            "rank": 192777,
             "rank_count": 1863383,
-            "rank_sort": 192801,
+            "rank_sort": 192802,
             "total": 1108
           },
           {
@@ -60,9 +60,9 @@
             "last_rank": 453366,
             "league_id": 16,
             "phase": 12,
-            "rank": 592076,
+            "rank": 592079,
             "rank_count": 1863382,
-            "rank_sort": 592151,
+            "rank_sort": 592154,
             "total": 204
           }
         ],
@@ -76,7 +76,7 @@
         "entry_can_leave": false,
         "entry_last_rank": 152668,
         "entry_percentile_rank": 15,
-        "entry_rank": 192776,
+        "entry_rank": 192777,
         "featured_entry_ids": [],
         "has_cup": true,
         "id": 16,
@@ -226,9 +226,9 @@
             "last_rank": 2311340,
             "league_id": 314,
             "phase": 6,
-            "rank": 2827312,
+            "rank": 2827313,
             "rank_count": 11442825,
-            "rank_sort": 2827546,
+            "rank_sort": 2827547,
             "total": 366
           },
           {
@@ -462,9 +462,9 @@
             "last_rank": 2311340,
             "league_id": 2430021,
             "phase": 6,
-            "rank": 2827312,
+            "rank": 2827313,
             "rank_count": 11442825,
-            "rank_sort": 2827546,
+            "rank_sort": 2827547,
             "total": 366
           },
           {
@@ -582,7 +582,7 @@
   "player_region_name": "Afghanistan",
   "started_event": 1,
   "summary_event_points": 54,
-  "summary_event_rank": 6194813,
+  "summary_event_rank": 6194815,
   "summary_overall_points": 1108,
   "summary_overall_rank": 1081115,
   "years_active": 15
