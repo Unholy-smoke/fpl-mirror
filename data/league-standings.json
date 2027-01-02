@@ -1,5 +1,5 @@
 {
-  "last_updated_data": "2027-01-02T18:54:48Z",
+  "last_updated_data": "2027-01-02T20:17:58Z",
   "league": {
     "admin_entry": 118670,
     "closed": false,
@@ -94,12 +94,12 @@
         "club_badge_src": null,
         "entry": 7307209,
         "entry_name": "JesusSelsPopeSenesi",
-        "event_total": 97,
+        "event_total": 98,
         "last_rank": 8,
         "player_name": "Chris Hodierne",
         "rank": 7,
         "rank_sort": 7,
-        "total": 1083
+        "total": 1084
       },
       {
         "club_badge_src": null,

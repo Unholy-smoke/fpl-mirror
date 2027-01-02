@@ -2,7 +2,7 @@
  "schema": "league-state/1",
  "as_of_gw": 19,
  "ft_for_gw": 20,
- "source_run_at": "2027-01-02T18:55:23Z",
+ "source_run_at": "2027-01-02T20:19:05Z",
  "league": "Shabanga",
  "entries": [
   {
@@ -1517,8 +1517,8 @@
    "manager": "Chris Hodierne",
    "team_name": "JesusSelsPopeSenesi",
    "rank": 7,
-   "total": 1083,
-   "gw_points": 97,
+   "total": 1084,
+   "gw_points": 98,
    "bank": 0.1,
    "free_transfers": 3,
    "transfers_total": 19,
