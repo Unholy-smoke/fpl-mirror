@@ -66490,10 +66490,10 @@
     "code": 2645380,
     "event": 19,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 186,
     "kickoff_time": "2027-01-01T20:00:00Z",
-    "minutes": 85,
+    "minutes": 90,
     "provisional_start_time": false,
     "pulse_id": 0,
     "started": true,
@@ -66559,6 +66559,14 @@
           {
             "element": 233,
             "value": 1
+          },
+          {
+            "element": 239,
+            "value": 1
+          },
+          {
+            "element": 244,
+            "value": 1
           }
         ],
         "h": [
@@ -66612,15 +66620,15 @@
         "a": [
           {
             "element": 243,
-            "value": 30
+            "value": 31
           },
           {
             "element": 239,
-            "value": 16
+            "value": 14
           },
           {
             "element": 244,
-            "value": 14
+            "value": 10
           },
           {
             "element": 226,
@@ -66628,6 +66636,10 @@
           },
           {
             "element": 238,
+            "value": 7
+          },
+          {
+            "element": 231,
             "value": 6
           },
           {
@@ -66635,15 +66647,11 @@
             "value": 6
           },
           {
-            "element": 231,
-            "value": 5
-          },
-          {
             "element": 236,
             "value": 4
           },
           {
-            "element": 229,
+            "element": 232,
             "value": 3
           },
           {
@@ -66655,12 +66663,16 @@
             "value": 2
           },
           {
-            "element": 232,
-            "value": 2
+            "element": 229,
+            "value": 1
+          },
+          {
+            "element": 249,
+            "value": -1
           },
           {
             "element": 233,
-            "value": -4
+            "value": -3
           },
           {
             "element": 230,
@@ -66670,7 +66682,7 @@
         "h": [
           {
             "element": 346,
-            "value": 42
+            "value": 41
           },
           {
             "element": 339,
@@ -66686,47 +66698,51 @@
           },
           {
             "element": 330,
-            "value": 16
+            "value": 20
+          },
+          {
+            "element": 338,
+            "value": 15
           },
           {
             "element": 334,
             "value": 14
           },
           {
-            "element": 338,
-            "value": 14
+            "element": 598,
+            "value": 12
           },
           {
             "element": 332,
-            "value": 13
-          },
-          {
-            "element": 598,
             "value": 11
-          },
-          {
-            "element": 335,
-            "value": 10
           },
           {
             "element": 331,
             "value": 9
           },
           {
-            "element": 385,
+            "element": 335,
             "value": 9
+          },
+          {
+            "element": 385,
+            "value": 8
+          },
+          {
+            "element": 343,
+            "value": 5
           },
           {
             "element": 329,
             "value": 3
           },
           {
-            "element": 343,
+            "element": 347,
             "value": 3
           },
           {
             "element": 260,
-            "value": -2
+            "value": -1
           }
         ],
         "identifier": "bps"
@@ -66735,27 +66751,27 @@
         "a": [
           {
             "element": 239,
-            "value": 12
+            "value": 13
           },
           {
             "element": 243,
             "value": 10
           },
           {
+            "element": 229,
+            "value": 8
+          },
+          {
             "element": 232,
             "value": 8
           },
           {
-            "element": 229,
-            "value": 7
-          },
-          {
             "element": 233,
-            "value": 6
+            "value": 8
           },
           {
             "element": 244,
-            "value": 4
+            "value": 5
           },
           {
             "element": 246,
@@ -66767,7 +66783,7 @@
           },
           {
             "element": 231,
-            "value": 2
+            "value": 3
           },
           {
             "element": 236,
@@ -66789,6 +66805,10 @@
         "h": [
           {
             "element": 338,
+            "value": 11
+          },
+          {
+            "element": 334,
             "value": 9
           },
           {
@@ -66796,15 +66816,11 @@
             "value": 8
           },
           {
-            "element": 334,
+            "element": 598,
             "value": 7
           },
           {
             "element": 345,
-            "value": 6
-          },
-          {
-            "element": 598,
             "value": 6
           },
           {
@@ -66834,6 +66850,14 @@
           {
             "element": 335,
             "value": 2
+          },
+          {
+            "element": 343,
+            "value": 2
+          },
+          {
+            "element": 347,
+            "value": 1
           }
         ],
         "identifier": "defensive_contribution"
